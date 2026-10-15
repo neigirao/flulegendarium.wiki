@@ -4,7 +4,7 @@ Entrada para manutenção do app. Atualizado em 15/10/2026.
 
 ## Comece aqui
 
-- [[Estado atual|Estado-atual]]: administração, exclusão no escopo do Lendas, privacidade, build e gates antes de release.
+- [Estado atual](https://github.com/neigirao/flulegendarium/wiki/Estado%E2%80%90atual): administração, exclusão no escopo do Lendas, privacidade, build e gates antes de release.
 - [README e setup](https://github.com/neigirao/flulegendarium/blob/main/README.md)
 - [Arquitetura](https://github.com/neigirao/flulegendarium/blob/main/docs/ARCHITECTURE.md)
 - [Contribuição e validação](https://github.com/neigirao/flulegendarium/blob/main/docs/CONTRIBUTING.md)
